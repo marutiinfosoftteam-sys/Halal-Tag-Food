@@ -1,0 +1,486 @@
+{
+ "version": 2,
+ "certifiers": [
+  {
+   "id": "ifanca",
+   "name": "Islamic Food and Nutrition Council of America",
+   "acronym": "IFANCA",
+   "country": "United States",
+   "region": "North America",
+   "websiteUrl": "https://www.ifanca.org",
+   "description": "Non-profit Halal certifier founded in 1982; its crescent-M symbol appears on food, supplements and ingredients worldwide.",
+   "offTags": [
+    "en:ifanca",
+    "en:ifanca-halal"
+   ]
+  },
+  {
+   "id": "hfsaa",
+   "name": "Halal Food Standards Alliance of America",
+   "acronym": "HFSAA",
+   "country": "United States",
+   "region": "North America",
+   "websiteUrl": "https://www.hfsaa.org",
+   "description": "US certifier focused on meat and poultry, with on-site inspection of hand slaughter.",
+   "offTags": [
+    "en:hfsaa"
+   ]
+  },
+  {
+   "id": "iswa",
+   "name": "ISWA Halal Certification Department",
+   "acronym": "ISWA",
+   "country": "United States",
+   "region": "North America",
+   "websiteUrl": null,
+   "description": "Halal certification department of the Islamic Society of the Washington Area.",
+   "offTags": [
+    "en:iswa-halal"
+   ]
+  },
+  {
+   "id": "hma_canada",
+   "name": "Halal Monitoring Authority",
+   "acronym": "HMA",
+   "country": "Canada",
+   "region": "North America",
+   "websiteUrl": "https://www.hmacanada.org",
+   "description": "Canadian Halal monitoring and certification body for meat, restaurants and food products.",
+   "offTags": [
+    "en:hma-halal"
+   ]
+  },
+  {
+   "id": "hmc_uk",
+   "name": "Halal Monitoring Committee",
+   "acronym": "HMC",
+   "country": "United Kingdom",
+   "region": "Europe",
+   "websiteUrl": "https://halalhmc.org",
+   "description": "UK body that monitors the whole supply chain, from slaughter (without stunning) to retail outlets.",
+   "offTags": [
+    "en:hmc",
+    "en:hmc-halal"
+   ]
+  },
+  {
+   "id": "hfa_uk",
+   "name": "Halal Food Authority",
+   "acronym": "HFA",
+   "country": "United Kingdom",
+   "region": "Europe",
+   "websiteUrl": "https://www.halalfoodauthority.com",
+   "description": "UK certifier for meat, poultry and food products, established in 1994.",
+   "offTags": [
+    "en:hfa",
+    "en:halal-food-authority"
+   ]
+  },
+  {
+   "id": "halal_control_eu",
+   "name": "Halal Control",
+   "acronym": "HC",
+   "country": "Germany",
+   "region": "Europe",
+   "websiteUrl": null,
+   "description": "European certification body based in Germany, accredited by several importing countries for food and ingredients.",
+   "offTags": [
+    "en:halal-control"
+   ]
+  },
+  {
+   "id": "hfce",
+   "name": "Halal Food Council of Europe",
+   "acronym": "HFCE",
+   "country": "Belgium",
+   "region": "Europe",
+   "websiteUrl": "https://www.hfce.eu",
+   "description": "Certifier for food, ingredients and cosmetics in Europe.",
+   "offTags": [
+    "en:hfce"
+   ]
+  },
+  {
+   "id": "avs",
+   "name": "A Votre Service",
+   "acronym": "AVS",
+   "country": "France",
+   "region": "Europe",
+   "websiteUrl": "https://www.avs.fr",
+   "description": "French association certifying meat and products with permanent controllers at slaughterhouses.",
+   "offTags": [
+    "fr:avs",
+    "en:avs-halal"
+   ]
+  },
+  {
+   "id": "jakim",
+   "name": "Department of Islamic Development Malaysia",
+   "acronym": "JAKIM",
+   "country": "Malaysia",
+   "region": "Asia",
+   "websiteUrl": "https://www.halal.gov.my",
+   "description": "Malaysian government agency; its Halal logo is one of the most widely recognised in the world.",
+   "offTags": [
+    "en:jakim",
+    "en:jakim-halal"
+   ]
+  },
+  {
+   "id": "mui",
+   "name": "Majelis Ulama Indonesia",
+   "acronym": "MUI",
+   "country": "Indonesia",
+   "region": "Asia",
+   "websiteUrl": "https://halalmui.org",
+   "description": "Indonesian Ulema Council; issues the religious fatwa behind Indonesia's Halal certification (administered by BPJPH).",
+   "offTags": [
+    "en:mui",
+    "en:mui-halal",
+    "en:halal-mui"
+   ]
+  },
+  {
+   "id": "bpjph",
+   "name": "Halal Product Assurance Organizing Agency",
+   "acronym": "BPJPH",
+   "country": "Indonesia",
+   "region": "Asia",
+   "websiteUrl": "https://halal.go.id",
+   "description": "Government agency in charge of mandatory Halal certification in Indonesia.",
+   "offTags": [
+    "en:bpjph"
+   ]
+  },
+  {
+   "id": "pha",
+   "name": "Pakistan Halal Authority",
+   "acronym": "PHA",
+   "country": "Pakistan",
+   "region": "Asia",
+   "websiteUrl": null,
+   "description": "Federal authority that regulates Halal certification of products in Pakistan.",
+   "offTags": [
+    "en:pha"
+   ]
+  },
+  {
+   "id": "jamiat",
+   "name": "Jamiat Ulama-i-Hind Halal Trust",
+   "acronym": "JUHHT",
+   "country": "India",
+   "region": "Asia",
+   "websiteUrl": null,
+   "description": "Issues Halal certificates for food and export products in India.",
+   "offTags": [
+    "en:jamiat-ulama-i-hind-halal-trust"
+   ]
+  },
+  {
+   "id": "gac",
+   "name": "GCC Accreditation Center",
+   "acronym": "GAC",
+   "country": "Saudi Arabia",
+   "region": "Middle East",
+   "websiteUrl": "https://www.gac.org.sa",
+   "description": "Accredits Halal certification bodies for the Gulf Cooperation Council states.",
+   "offTags": []
+  },
+  {
+   "id": "instituto_halal",
+   "name": "Instituto Halal",
+   "acronym": "IH",
+   "country": "Spain",
+   "region": "Europe",
+   "websiteUrl": "https://www.institutohalal.com",
+   "description": "Spanish certifier of Halal food, cosmetics and services.",
+   "offTags": [
+    "es:instituto-halal"
+   ]
+  },
+  {
+   "id": "halal_australia",
+   "name": "Halal Australia",
+   "acronym": "HA",
+   "country": "Australia",
+   "region": "Oceania",
+   "websiteUrl": null,
+   "description": "Certifies food products and abattoirs for export and local markets.",
+   "offTags": [
+    "en:halal-australia"
+   ]
+  },
+  {
+   "id": "muis",
+   "name": "Majlis Ugama Islam Singapura",
+   "acronym": "MUIS",
+   "country": "Singapore",
+   "region": "Asia",
+   "websiteUrl": "https://www.muis.gov.sg",
+   "description": "Islamic Religious Council of Singapore, the national Halal certification authority.",
+   "offTags": [
+    "en:muis",
+    "en:muis-halal"
+   ]
+  },
+  {
+   "id": "cicot",
+   "name": "Central Islamic Committee of Thailand",
+   "acronym": "CICOT",
+   "country": "Thailand",
+   "region": "Asia",
+   "websiteUrl": "https://www.halal.or.th",
+   "description": "Thailand's national Halal certification authority.",
+   "offTags": [
+    "en:cicot"
+   ]
+  },
+  {
+   "id": "hak_turkey",
+   "name": "Halal Accreditation Agency",
+   "acronym": "HAK",
+   "country": "Türkiye",
+   "region": "Europe / Asia",
+   "websiteUrl": "https://www.hak.gov.tr",
+   "description": "Turkish state agency that accredits Halal certification bodies.",
+   "offTags": [
+    "en:hak"
+   ]
+  },
+  {
+   "id": "gimdes",
+   "name": "GIMDES – Food and Needs Inspection and Certification Research Association",
+   "acronym": "GIMDES",
+   "country": "Türkiye",
+   "region": "Europe / Asia",
+   "websiteUrl": "https://www.gimdes.org",
+   "description": "Turkish non-governmental Halal certifier.",
+   "offTags": [
+    "en:gimdes"
+   ]
+  },
+  {
+   "id": "esma_uae",
+   "name": "Emirates Authority for Standardization and Metrology (now MoIAT)",
+   "acronym": "ESMA",
+   "country": "United Arab Emirates",
+   "region": "Middle East",
+   "websiteUrl": "https://www.moiat.gov.ae",
+   "description": "UAE Halal national mark, now managed by the Ministry of Industry and Advanced Technology.",
+   "offTags": [
+    "en:esma",
+    "en:uae-halal"
+   ]
+  },
+  {
+   "id": "sfda",
+   "name": "Saudi Food and Drug Authority – Halal Center",
+   "acronym": "SFDA",
+   "country": "Saudi Arabia",
+   "region": "Middle East",
+   "websiteUrl": "https://www.sfda.gov.sa",
+   "description": "Saudi authority that registers and accredits Halal certificates for products imported into the Kingdom.",
+   "offTags": [
+    "en:sfda"
+   ]
+  },
+  {
+   "id": "sanha",
+   "name": "South African National Halaal Authority",
+   "acronym": "SANHA",
+   "country": "South Africa",
+   "region": "Africa",
+   "websiteUrl": "https://www.sanha.org.za",
+   "description": "Major Halaal certifier in South Africa and neighbouring countries.",
+   "offTags": [
+    "en:sanha"
+   ]
+  },
+  {
+   "id": "mjc",
+   "name": "Muslim Judicial Council Halaal Trust",
+   "acronym": "MJC",
+   "country": "South Africa",
+   "region": "Africa",
+   "websiteUrl": "https://www.mjchalaaltrust.co.za",
+   "description": "Cape Town based Halaal certification trust.",
+   "offTags": [
+    "en:mjc-halaal"
+   ]
+  },
+  {
+   "id": "hca_au",
+   "name": "Halal Certification Authority Australia",
+   "acronym": "HCA",
+   "country": "Australia",
+   "region": "Oceania",
+   "websiteUrl": "https://www.halalcertification.com.au",
+   "description": "Australian certifier for food, meat and export products.",
+   "offTags": [
+    "en:hca-halal"
+   ]
+  },
+  {
+   "id": "afic",
+   "name": "Australian Federation of Islamic Councils",
+   "acronym": "AFIC",
+   "country": "Australia",
+   "region": "Oceania",
+   "websiteUrl": "https://www.afic.com.au",
+   "description": "National Muslim body that also operates Halal certification.",
+   "offTags": [
+    "en:afic"
+   ]
+  },
+  {
+   "id": "argml",
+   "name": "Association Rituelle de la Grande Mosquée de Lyon",
+   "acronym": "ARGML",
+   "country": "France",
+   "region": "Europe",
+   "websiteUrl": null,
+   "description": "",
+   "offTags": []
+  },
+  {
+   "id": "halal_reunion",
+   "name": "Commission de Surveillance du Halal de la Réunion",
+   "acronym": "Halal Réunion",
+   "country": "Réunion",
+   "region": "Africa",
+   "websiteUrl": null,
+   "description": "",
+   "offTags": []
+  },
+  {
+   "id": "acmif",
+   "name": "Contrôle de la Mosquée d'Évry-Courcouronnes",
+   "acronym": "ACMIF",
+   "country": "France",
+   "region": "Europe",
+   "websiteUrl": null,
+   "description": "",
+   "offTags": []
+  },
+  {
+   "id": "eurohalal",
+   "name": "EuroHalal – Office of Control and Certification",
+   "acronym": "EuroHalal",
+   "country": "Belgium",
+   "region": "Europe",
+   "websiteUrl": null,
+   "description": "",
+   "offTags": []
+  },
+  {
+   "id": "hfci",
+   "name": "Halal Food Certification of India",
+   "acronym": "",
+   "country": "India",
+   "region": "Asia",
+   "websiteUrl": null,
+   "description": "",
+   "offTags": []
+  },
+  {
+   "id": "hfc_turkey",
+   "name": "Halal Food Council of Turkey",
+   "acronym": "",
+   "country": "Türkiye",
+   "region": "Europe",
+   "websiteUrl": null,
+   "description": "",
+   "offTags": []
+  },
+  {
+   "id": "hqc",
+   "name": "Halal Quality Control",
+   "acronym": "HQC",
+   "country": "Netherlands",
+   "region": "Europe",
+   "websiteUrl": "https://hqc.eu",
+   "description": "",
+   "offTags": []
+  },
+  {
+   "id": "ifancc",
+   "name": "Islamic Food and Nutrition Council of Canada",
+   "acronym": "IFANCC",
+   "country": "Canada",
+   "region": "North America",
+   "websiteUrl": "https://ifancc.org",
+   "description": "",
+   "offTags": []
+  },
+  {
+   "id": "iza",
+   "name": "Islamisches Zentrum Aachen (Bilal-Moschee)",
+   "acronym": "IZA",
+   "country": "Germany",
+   "region": "Europe",
+   "websiteUrl": "https://izaachen.de/halal-zertifizierung/",
+   "description": "",
+   "offTags": []
+  },
+  {
+   "id": "mci",
+   "name": "Muslim Conseil International",
+   "acronym": "MCI",
+   "country": "France",
+   "region": "Europe",
+   "websiteUrl": null,
+   "description": "",
+   "offTags": []
+  },
+  {
+   "id": "hmcg",
+   "name": "Muslim Consumer Group",
+   "acronym": "H-MCG",
+   "country": "United States",
+   "region": "North America",
+   "websiteUrl": null,
+   "description": "",
+   "offTags": []
+  },
+  {
+   "id": "nishi_nippon",
+   "name": "Nishi-Nippon Halal Association",
+   "acronym": "",
+   "country": "Japan",
+   "region": "Asia",
+   "websiteUrl": null,
+   "description": "",
+   "offTags": []
+  },
+  {
+   "id": "shc",
+   "name": "Shandong Halal Certification Service",
+   "acronym": "SHC",
+   "country": "China",
+   "region": "Asia",
+   "websiteUrl": "https://www.ehalal.cn",
+   "description": "",
+   "offTags": []
+  },
+  {
+   "id": "sfcvh",
+   "name": "Société Française de Contrôle de Viande Halal",
+   "acronym": "SFCVH",
+   "country": "France",
+   "region": "Europe",
+   "websiteUrl": null,
+   "description": "",
+   "offTags": []
+  },
+  {
+   "id": "alraid",
+   "name": "Альраїд Центр Досліджень та Сертифікації",
+   "acronym": "Alraid",
+   "country": "Ukraine",
+   "region": "Europe",
+   "websiteUrl": null,
+   "description": "",
+   "offTags": []
+  }
+ ]
+}

@@ -1,0 +1,314 @@
+# E-number table used by generate.js. Columns: code|name|class|status|origin|toxicity|note
+# class: C colour, P preservative, A antioxidant, T thickener, E emulsifier, R acidity regulator, K anti-caking, F flavour enhancer, G glazing/gas, S sweetener, M modified starch, O other
+# status: H halal, M mushbooh, X haram. origin: V vegetable, A animal, P pork, I insects, L alcohol, O petroleum, S synthetic, N mineral. toxicity 1 (none) to 5 (very toxic)
+E100|Curcumin|C|H|V|1|Yellow colour from turmeric.
+E101|Riboflavin (vitamin B2)|C|H|S|1|
+E101a|Riboflavin-5'-phosphate|C|H|S|1|
+E102|Tartrazine|C|H|S|3|Azo dye. EU labelling: may have an adverse effect on activity and attention in children.
+E104|Quinoline yellow|C|H|S|3|Azo dye. EU labelling: may have an adverse effect on activity and attention in children.
+E110|Sunset yellow FCF|C|H|S|3|Azo dye. EU labelling: may have an adverse effect on activity and attention in children.
+E120|Carmine, cochineal|C|X|I|2|Red colour made from crushed cochineal insects. Considered Haram by most scholars.
+E122|Azorubine, carmoisine|C|H|S|3|Azo dye. EU labelling: may have an adverse effect on activity and attention in children.
+E123|Amaranth|C|H|S|4|Azo dye. Not authorised in the USA.
+E124|Ponceau 4R|C|H|S|3|Azo dye. EU labelling: may have an adverse effect on activity and attention in children.
+E127|Erythrosine|C|H|S|3|Contains iodine; use is restricted to a few foods.
+E128|Red 2G|C|H|S|5|No longer authorised in the EU.
+E129|Allura red AC|C|H|S|3|Azo dye. EU labelling: may have an adverse effect on activity and attention in children.
+E131|Patent blue V|C|H|S|2|
+E132|Indigotine|C|H|S|2|
+E133|Brilliant blue FCF|C|H|S|2|
+E140|Chlorophylls|C|H|V|1|Green pigment of plants.
+E141|Copper chlorophyll complexes|C|H|V|1|
+E142|Green S|C|H|S|2|
+E150a|Plain caramel|C|H|V|1|
+E150b|Caustic sulphite caramel|C|H|V|2|
+E150c|Ammonia caramel|C|H|V|2|
+E150d|Sulphite ammonia caramel|C|H|V|2|
+E151|Brilliant black BN|C|H|S|3|
+E153|Vegetable carbon|C|M|V|2|Usually from plants, but carbon black can also be made from animal bones.
+E155|Brown HT|C|H|S|3|
+E160a|Carotenes|C|M|V|1|The colour itself is fine, but it is often formulated with gelatine as a carrier.
+E160b|Annatto, bixin, norbixin|C|H|V|2|
+E160c|Paprika extract|C|H|V|1|
+E160d|Lycopene|C|H|V|1|
+E160e|Beta-apo-8'-carotenal|C|M|S|1|The colour itself is fine, but it is often formulated with gelatine as a carrier.
+E161b|Lutein|C|H|V|1|
+E161g|Canthaxanthin|C|M|S|2|The colour itself is fine, but it is often formulated with gelatine as a carrier.
+E162|Beetroot red|C|H|V|1|
+E163|Anthocyanins|C|H|V|1|
+E170|Calcium carbonate|C|H|N|1|
+E171|Titanium dioxide|C|H|N|4|No longer authorised as a food additive in the EU since 2022.
+E172|Iron oxides and hydroxides|C|H|N|1|
+E173|Aluminium|C|H|N|3|
+E174|Silver|C|H|N|2|
+E175|Gold|C|H|N|2|
+E180|Litholrubine BK|C|H|S|2|
+E200|Sorbic acid|P|H|S|1|
+E202|Potassium sorbate|P|H|S|1|
+E203|Calcium sorbate|P|H|S|1|
+E210|Benzoic acid|P|H|S|2|
+E211|Sodium benzoate|P|H|S|2|
+E212|Potassium benzoate|P|H|S|2|
+E213|Calcium benzoate|P|H|S|2|
+E214|Ethyl p-hydroxybenzoate|P|H|S|3|
+E215|Sodium ethyl p-hydroxybenzoate|P|H|S|3|
+E218|Methyl p-hydroxybenzoate|P|H|S|3|
+E219|Sodium methyl p-hydroxybenzoate|P|H|S|3|
+E220|Sulphur dioxide|P|H|S|3|Sulphites can trigger reactions in people with asthma.
+E221|Sodium sulphite|P|H|S|3|Sulphites can trigger reactions in people with asthma.
+E222|Sodium bisulphite|P|H|S|3|Sulphites can trigger reactions in people with asthma.
+E223|Sodium metabisulphite|P|H|S|3|Sulphites can trigger reactions in people with asthma.
+E224|Potassium metabisulphite|P|H|S|3|Sulphites can trigger reactions in people with asthma.
+E226|Calcium sulphite|P|H|S|3|
+E227|Calcium bisulphite|P|H|S|3|
+E228|Potassium bisulphite|P|H|S|3|
+E234|Nisin|P|H|S|1|Produced by bacterial fermentation.
+E235|Natamycin|P|H|S|2|
+E239|Hexamethylene tetramine|P|H|S|3|
+E242|Dimethyl dicarbonate|P|H|S|2|
+E249|Potassium nitrite|P|H|S|4|Nitrites can form nitrosamines; limit processed meats.
+E250|Sodium nitrite|P|H|S|4|Nitrites can form nitrosamines; limit processed meats.
+E251|Sodium nitrate|P|H|S|3|
+E252|Potassium nitrate|P|H|S|3|
+E260|Acetic acid|R|H|S|1|
+E261|Potassium acetates|R|H|S|1|
+E262|Sodium acetates|R|H|S|1|
+E263|Calcium acetate|R|H|S|1|
+E270|Lactic acid|R|H|V|1|Usually made by fermenting sugars; it does not have to come from milk.
+E280|Propionic acid|P|H|S|1|
+E281|Sodium propionate|P|H|S|1|
+E282|Calcium propionate|P|H|S|2|
+E283|Potassium propionate|P|H|S|1|
+E284|Boric acid|P|H|N|4|
+E285|Sodium tetraborate (borax)|P|H|N|4|
+E290|Carbon dioxide|G|H|N|1|
+E296|Malic acid|R|H|S|1|
+E297|Fumaric acid|R|H|S|1|
+E300|Ascorbic acid (vitamin C)|A|H|S|1|
+E301|Sodium ascorbate|A|H|S|1|
+E302|Calcium ascorbate|A|H|S|1|
+E304|Ascorbyl palmitate|A|M|S|1|Made from fatty acids, which can come from vegetable oils or animal fats (including pork).
+E306|Tocopherol-rich extract (vitamin E)|A|H|V|1|
+E307|Alpha-tocopherol|A|H|S|1|
+E308|Gamma-tocopherol|A|H|S|1|
+E309|Delta-tocopherol|A|H|S|1|
+E310|Propyl gallate|A|H|S|3|
+E315|Erythorbic acid|A|H|S|1|
+E316|Sodium erythorbate|A|H|S|1|
+E319|Tertiary-butylhydroquinone (TBHQ)|A|H|O|3|
+E320|Butylated hydroxyanisole (BHA)|A|H|O|3|Classified as possibly carcinogenic to humans (IARC group 2B).
+E321|Butylated hydroxytoluene (BHT)|A|H|O|3|
+E322|Lecithins|E|H|V|1|Usually from soy or sunflower; egg lecithin is also permissible.
+E325|Sodium lactate|R|H|S|1|
+E326|Potassium lactate|R|H|S|1|
+E327|Calcium lactate|R|H|S|1|
+E330|Citric acid|R|H|V|1|
+E331|Sodium citrates|R|H|S|1|
+E332|Potassium citrates|R|H|S|1|
+E333|Calcium citrates|R|H|S|1|
+E334|Tartaric acid|R|M|V|1|Usually a by-product of wine making.
+E335|Sodium tartrates|R|M|V|1|Usually a by-product of wine making.
+E336|Potassium tartrates (cream of tartar)|R|M|V|1|Usually a by-product of wine making.
+E337|Sodium potassium tartrate|R|M|V|1|Usually a by-product of wine making.
+E338|Phosphoric acid|R|H|N|2|
+E339|Sodium phosphates|R|H|N|2|
+E340|Potassium phosphates|R|H|N|2|
+E341|Calcium phosphates|R|H|N|1|
+E343|Magnesium phosphates|R|H|N|1|
+E350|Sodium malates|R|H|S|1|
+E351|Potassium malate|R|H|S|1|
+E352|Calcium malates|R|H|S|1|
+E353|Metatartaric acid|R|M|V|1|Usually a by-product of wine making.
+E354|Calcium tartrate|R|M|V|1|Usually a by-product of wine making.
+E355|Adipic acid|R|H|S|1|
+E363|Succinic acid|R|H|S|1|
+E380|Triammonium citrate|R|H|S|1|
+E385|Calcium disodium EDTA|A|H|S|3|
+E392|Extracts of rosemary|A|H|V|1|
+E400|Alginic acid|T|H|V|1|From seaweed.
+E401|Sodium alginate|T|H|V|1|From seaweed.
+E402|Potassium alginate|T|H|V|1|
+E403|Ammonium alginate|T|H|V|1|
+E404|Calcium alginate|T|H|V|1|
+E405|Propane-1,2-diol alginate|T|H|S|1|
+E406|Agar|T|H|V|1|Gelling agent from red algae; a plant alternative to gelatine.
+E407|Carrageenan|T|H|V|2|From red seaweed.
+E407a|Processed eucheuma seaweed|T|H|V|2|
+E410|Locust bean gum|T|H|V|1|
+E412|Guar gum|T|H|V|1|
+E413|Tragacanth|T|H|V|1|
+E414|Gum arabic (acacia gum)|T|H|V|1|
+E415|Xanthan gum|T|H|V|1|Made by bacterial fermentation of sugars.
+E416|Karaya gum|T|H|V|1|
+E417|Tara gum|T|H|V|1|
+E418|Gellan gum|T|H|V|1|
+E420|Sorbitol|S|H|V|2|Large amounts can have a laxative effect.
+E421|Mannitol|S|H|V|2|Large amounts can have a laxative effect.
+E422|Glycerol|T|M|A|1|Can come from animal fat, vegetable oil or synthesis.
+E425|Konjac|T|H|V|2|
+E426|Soybean hemicellulose|T|H|V|1|
+E427|Cassia gum|T|H|V|1|
+E431|Polyoxyethylene (40) stearate|E|M|A|2|Made from fatty acids, which can come from vegetable oils or animal fats (including pork).
+E432|Polysorbate 20|E|M|A|2|Made from fatty acids, which can come from vegetable oils or animal fats (including pork).
+E433|Polysorbate 80|E|M|A|2|Made from fatty acids, which can come from vegetable oils or animal fats (including pork).
+E434|Polysorbate 40|E|M|A|2|Made from fatty acids, which can come from vegetable oils or animal fats (including pork).
+E435|Polysorbate 60|E|M|A|2|Made from fatty acids, which can come from vegetable oils or animal fats (including pork).
+E436|Polysorbate 65|E|M|A|2|Made from fatty acids, which can come from vegetable oils or animal fats (including pork).
+E440|Pectins|T|H|V|1|From fruit.
+E441|Gelatine|T|X|P|1|Most commercial gelatine is made from pork. Only certified Halal bovine or fish gelatine is acceptable.
+E428|Gelatine (old code)|T|X|P|1|Code used for gelatine in some databases. Most commercial gelatine is made from pork.
+E442|Ammonium phosphatides|E|M|V|1|
+E444|Sucrose acetate isobutyrate|E|H|S|2|
+E445|Glycerol esters of wood rosins|E|H|V|2|
+E450|Diphosphates|R|H|N|2|
+E451|Triphosphates|R|H|N|2|
+E452|Polyphosphates|R|H|N|2|
+E459|Beta-cyclodextrin|T|H|V|1|
+E460|Cellulose|T|H|V|1|
+E461|Methyl cellulose|T|H|V|1|
+E463|Hydroxypropyl cellulose|T|H|V|1|
+E464|Hydroxypropyl methyl cellulose|T|H|V|1|
+E466|Carboxymethyl cellulose|T|H|V|2|
+E468|Crosslinked sodium carboxymethyl cellulose|T|H|V|1|
+E469|Enzymatically hydrolysed carboxymethyl cellulose|T|H|V|1|
+E470a|Sodium, potassium and calcium salts of fatty acids|E|M|A|1|Made from fatty acids, which can come from vegetable oils or animal fats (including pork).
+E470b|Magnesium salts of fatty acids|E|M|A|1|Made from fatty acids, which can come from vegetable oils or animal fats (including pork).
+E471|Mono- and diglycerides of fatty acids|E|M|A|1|Made from fatty acids, which can come from vegetable oils or animal fats (including pork).
+E472a|Acetic acid esters of mono- and diglycerides|E|M|A|1|Made from fatty acids, which can come from vegetable oils or animal fats (including pork).
+E472b|Lactic acid esters of mono- and diglycerides|E|M|A|1|Made from fatty acids, which can come from vegetable oils or animal fats (including pork).
+E472c|Citric acid esters of mono- and diglycerides|E|M|A|1|Made from fatty acids, which can come from vegetable oils or animal fats (including pork).
+E472d|Tartaric acid esters of mono- and diglycerides|E|M|A|1|Made from fatty acids, which can come from vegetable oils or animal fats (including pork).
+E472e|Mono- and diacetyl tartaric acid esters (DATEM)|E|M|A|1|Made from fatty acids, which can come from vegetable oils or animal fats (including pork).
+E472f|Mixed acetic and tartaric acid esters|E|M|A|1|Made from fatty acids, which can come from vegetable oils or animal fats (including pork).
+E473|Sucrose esters of fatty acids|E|M|A|1|Made from fatty acids, which can come from vegetable oils or animal fats (including pork).
+E474|Sucroglycerides|E|M|A|1|Made from fatty acids, which can come from vegetable oils or animal fats (including pork).
+E475|Polyglycerol esters of fatty acids|E|M|A|1|Made from fatty acids, which can come from vegetable oils or animal fats (including pork).
+E476|Polyglycerol polyricinoleate (PGPR)|E|H|V|1|Made from castor oil.
+E477|Propane-1,2-diol esters of fatty acids|E|M|A|1|Made from fatty acids, which can come from vegetable oils or animal fats (including pork).
+E479b|Thermally oxidised soya bean oil|E|H|V|1|
+E481|Sodium stearoyl-2-lactylate|E|M|A|1|Made from fatty acids, which can come from vegetable oils or animal fats (including pork).
+E482|Calcium stearoyl-2-lactylate|E|M|A|1|Made from fatty acids, which can come from vegetable oils or animal fats (including pork).
+E483|Stearyl tartrate|E|M|A|1|Made from fatty acids, which can come from vegetable oils or animal fats (including pork).
+E491|Sorbitan monostearate|E|M|A|1|Made from fatty acids, which can come from vegetable oils or animal fats (including pork).
+E492|Sorbitan tristearate|E|M|A|1|Made from fatty acids, which can come from vegetable oils or animal fats (including pork).
+E493|Sorbitan monolaurate|E|M|A|1|Made from fatty acids, which can come from vegetable oils or animal fats (including pork).
+E494|Sorbitan monooleate|E|M|A|1|Made from fatty acids, which can come from vegetable oils or animal fats (including pork).
+E495|Sorbitan monopalmitate|E|M|A|1|Made from fatty acids, which can come from vegetable oils or animal fats (including pork).
+E500|Sodium carbonates (baking soda)|R|H|N|1|
+E501|Potassium carbonates|R|H|N|1|
+E503|Ammonium carbonates|R|H|N|1|
+E504|Magnesium carbonates|R|H|N|1|
+E507|Hydrochloric acid|R|H|N|1|
+E508|Potassium chloride|R|H|N|1|
+E509|Calcium chloride|R|H|N|1|
+E511|Magnesium chloride|R|H|N|1|
+E513|Sulphuric acid|R|H|N|1|
+E514|Sodium sulphates|R|H|N|1|
+E516|Calcium sulphate|R|H|N|1|
+E524|Sodium hydroxide|R|H|N|1|
+E525|Potassium hydroxide|R|H|N|1|
+E526|Calcium hydroxide|R|H|N|1|
+E527|Ammonium hydroxide|R|H|N|1|
+E529|Calcium oxide|R|H|N|1|
+E530|Magnesium oxide|R|H|N|1|
+E535|Sodium ferrocyanide|K|H|N|2|
+E536|Potassium ferrocyanide|K|H|N|2|
+E538|Calcium ferrocyanide|K|H|N|2|
+E541|Sodium aluminium phosphate|R|H|N|3|
+E542|Edible bone phosphate|K|X|A|1|Made from animal bones, which are usually not from Halal-slaughtered animals.
+E551|Silicon dioxide|K|H|N|1|
+E552|Calcium silicate|K|H|N|1|
+E553a|Magnesium silicate|K|H|N|1|
+E553b|Talc|K|H|N|2|
+E554|Sodium aluminium silicate|K|H|N|3|
+E555|Potassium aluminium silicate|K|H|N|2|
+E556|Calcium aluminium silicate|K|H|N|3|
+E559|Aluminium silicate (kaolin)|K|H|N|2|
+E570|Fatty acids (stearic acid)|K|M|A|1|Made from fatty acids, which can come from vegetable oils or animal fats (including pork).
+E572|Magnesium stearate|K|M|A|1|Made from fatty acids, which can come from vegetable oils or animal fats (including pork).
+E574|Gluconic acid|R|H|S|1|
+E575|Glucono-delta-lactone|R|H|S|1|
+E576|Sodium gluconate|R|H|S|1|
+E577|Potassium gluconate|R|H|S|1|
+E578|Calcium gluconate|R|H|S|1|
+E579|Ferrous gluconate|C|H|N|1|
+E585|Ferrous lactate|C|H|N|1|
+E620|Glutamic acid|F|H|V|2|
+E621|Monosodium glutamate (MSG)|F|H|V|2|Produced by fermentation. Some people are sensitive to large amounts.
+E622|Monopotassium glutamate|F|H|V|2|
+E623|Calcium diglutamate|F|H|V|2|
+E624|Monoammonium glutamate|F|H|V|2|
+E625|Magnesium diglutamate|F|H|V|2|
+E626|Guanylic acid|F|M|A|2|Can be produced from yeast, sardines or meat extracts.
+E627|Disodium guanylate|F|M|A|2|Can be produced from yeast, sardines or meat extracts.
+E628|Dipotassium guanylate|F|M|A|2|Can be produced from yeast, sardines or meat extracts.
+E629|Calcium guanylate|F|M|A|2|Can be produced from yeast, sardines or meat extracts.
+E630|Inosinic acid|F|M|A|2|Can be produced from yeast, sardines or meat extracts.
+E631|Disodium inosinate|F|M|A|2|Often produced from meat or fish.
+E632|Dipotassium inosinate|F|M|A|2|Can be produced from yeast, sardines or meat extracts.
+E633|Calcium inosinate|F|M|A|2|Can be produced from yeast, sardines or meat extracts.
+E634|Calcium 5'-ribonucleotides|F|M|A|2|Can be produced from yeast, sardines or meat extracts.
+E635|Disodium 5'-ribonucleotides|F|M|A|2|Can be produced from yeast, sardines or meat extracts.
+E636|Maltol|F|H|S|1|
+E637|Ethyl maltol|F|H|S|1|
+E640|Glycine|F|M|A|1|Can be obtained from gelatine.
+E650|Zinc acetate|F|H|S|1|
+E900|Dimethylpolysiloxane|O|H|S|1|
+E901|Beeswax|G|H|I|1|Produced by bees; permissible.
+E902|Candelilla wax|G|H|V|1|
+E903|Carnauba wax|G|H|V|1|
+E904|Shellac|G|M|I|1|Secretion of the lac insect. Most scholars permit it; some consider it doubtful.
+E905|Microcrystalline wax|G|H|O|2|
+E907|Hydrogenated poly-1-decene|G|H|O|2|
+E912|Montan acid esters|G|H|O|2|
+E914|Oxidised polyethylene wax|G|H|O|2|
+E920|L-cysteine|O|M|A|1|Can be made from human hair, poultry feathers or pig bristles. Synthetic or plant-fermented forms are Halal.
+E921|L-cystine|O|M|A|1|Can be made from hair or feathers.
+E927b|Carbamide|O|H|S|1|
+E938|Argon|G|H|N|1|
+E939|Helium|G|H|N|1|
+E941|Nitrogen|G|H|N|1|
+E942|Nitrous oxide|G|H|N|1|
+E943a|Butane|G|H|O|1|
+E943b|Isobutane|G|H|O|1|
+E944|Propane|G|H|O|1|
+E948|Oxygen|G|H|N|1|
+E949|Hydrogen|G|H|N|1|
+E950|Acesulfame K|S|H|S|2|
+E951|Aspartame|S|H|S|3|Classified as possibly carcinogenic (IARC group 2B). Not suitable for people with phenylketonuria.
+E952|Cyclamates|S|H|S|3|Not authorised in the USA.
+E953|Isomalt|S|H|V|2|
+E954|Saccharin|S|H|S|3|
+E955|Sucralose|S|H|S|2|
+E957|Thaumatin|S|H|V|1|
+E959|Neohesperidine DC|S|H|V|1|
+E960|Steviol glycosides (stevia)|S|H|V|1|
+E961|Neotame|S|H|S|2|
+E962|Aspartame-acesulfame salt|S|H|S|3|
+E965|Maltitol|S|H|V|2|
+E966|Lactitol|S|H|A|2|Made from milk sugar.
+E967|Xylitol|S|H|V|2|
+E968|Erythritol|S|H|V|1|
+E969|Advantame|S|H|S|2|
+E999|Quillaia extract|O|H|V|1|
+E1103|Invertase|O|H|V|1|Enzyme usually obtained from yeast.
+E1105|Lysozyme|P|H|A|1|Obtained from egg white.
+E1200|Polydextrose|O|H|S|1|
+E1201|Polyvinylpyrrolidone|O|H|S|2|
+E1404|Oxidised starch|M|H|V|1|
+E1410|Monostarch phosphate|M|H|V|1|
+E1412|Distarch phosphate|M|H|V|1|
+E1413|Phosphated distarch phosphate|M|H|V|1|
+E1414|Acetylated distarch phosphate|M|H|V|1|
+E1420|Acetylated starch|M|H|V|1|
+E1422|Acetylated distarch adipate|M|H|V|1|
+E1440|Hydroxypropyl starch|M|H|V|1|
+E1442|Hydroxypropyl distarch phosphate|M|H|V|1|
+E1450|Starch sodium octenyl succinate|M|H|V|1|
+E1451|Acetylated oxidised starch|M|H|V|1|
+E1505|Triethyl citrate|O|H|S|1|
+E1510|Ethanol|O|X|L|2|Alcohol. Haram when added as an ingredient.
+E1518|Glyceryl triacetate (triacetin)|O|M|A|1|The glycerol part can be of animal origin.
+E1519|Benzyl alcohol|O|H|S|2|Not an intoxicating alcohol.
+E1520|Propylene glycol|O|H|S|2|
+E1521|Polyethylene glycol|O|H|S|2|
